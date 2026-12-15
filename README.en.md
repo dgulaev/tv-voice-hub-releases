@@ -64,10 +64,33 @@ Mouse support in the dock and hub — toggle in dock settings.
 
 ### Hub (home screen)
 
-History, bookmarks, catalog tabs (Kinopoisk, RuTracker, Kinozal, NNM-Club), **Aggregator**, sort, genre filter, and **Continue** from series progress.  
+History, bookmarks, catalog tabs (Kinopoisk, RuTracker, Kinozal, NNM-Club), **Xtream Codes** (Live / Movies / Series), **Aggregator**, sort, genre filter, and **Continue** from series progress.  
 Title card: trailer, TMDB / Kinopoisk / IMDb ratings, cast, reviews, similar titles, “Watch in …”, tracker torrent chips.
 
 Use the remote mic or open the app from the home screen — search by title (year optional), by actor, plus simple queries (weather, time, calculator, open an app).
+
+### Xtream Codes
+
+Enter server, username, and password for **Xtream Codes** in settings. The side menu then shows **Live TV**, **Movies**, and **Series** (right after Bookmarks).
+
+1. **Live** — groups and channels, favorites, archive and LIVE badges from EPG.  
+2. Open a channel in the **built-in hub player** (or an external IPTV player if selected in settings).  
+3. **Movies / Series** — poster grids, favorites, Home search across all content kinds.  
+4. Series detail: seasons and episodes, watch progress, catalog enrichment for posters and overviews.  
+5. **EPG** — programme guide, archive (timeshift), day navigation; in the player — channels and EPG beside the picture.
+
+Catalog data loads fast: local snapshot first, network refresh in the background.
+
+### Built-in player
+
+Media3 player for live, archive, Xtream movies/series, and torrents (including system “open video” intents).
+
+- OSD: play/pause, seek step, progress and programme strip from EPG  
+- Live: channel list and EPG side by side; hold ↑↓ keeps the list in sync  
+- Movies/torrents: resume or start over; buffer percent; keep buffering while paused  
+- Display refresh matching (Auto / seamless / manual); live defaults toward 50 Hz for typical 25/50 channels  
+- Surround passthrough, VOD disk cache, tunneled video  
+- Optional external IPTV player for Xtream (including Nova Video Player)
 
 ### Aggregator
 
@@ -75,8 +98,7 @@ One query in the side menu → shelves as they become ready:
 
 - history and bookmarks;
 - TMDB / Kinopoisk catalog;
-- top torrents from **RuTracker**, **Kinozal**, **NNM-Club** (seeders, size, badges);
-- **IPTV** — in development (placeholder shelf).
+- top torrents from **RuTracker**, **Kinozal**, **NNM-Club** (seeders, size, badges).
 
 Open a title card or a torrent and send it to TorrServe. If sign-in or an access check is needed, the shelf shows status and a jump into the tracker section.
 
@@ -127,6 +149,27 @@ Open a title card or a torrent and send it to TorrServe. If sign-in or an access
 - **Kinopoisk** — QR sign-in, import “Watch later”, sidebar tab, KP rating on cards
 - Hub backup export / import to device storage
 
+### Xtream Codes (IPTV)
+
+- Connect with URL / username / password; **Live**, **Movies**, **Series** in the menu
+- Live channels: groups, favorites, icons, archive and LIVE marks
+- EPG and programme archive (timeshift); scroll and focus without jumps
+- VOD and series: categories, posters, favorites, title search
+- Series detail with seasons/episodes and progress; poster and overview enrichment
+- Fast entry: local catalog first, network refresh in the background
+- Play in the built-in player or an external IPTV client
+
+### Built-in player (Media3)
+
+- Live, archive, Xtream VOD/episodes, torrents, and system VIEW intents
+- Bottom bar: seek, progress, programme boundaries from EPG
+- Side channel/EPG panel during live
+- Resume / start-over dialog for VOD and torrents
+- Buffer indicator for files; keep filling while paused; clear session cache on exit
+- Refresh rate: Auto (match film frames), seamless, manual; live uses the 50 Hz family for 25/50
+- Surround passthrough, tunneled video, VOD disk cache
+- Seek step, OSD timeout, and on-screen clock settings
+
 ### Torrents and playback
 
 - **Torr** chip in the dock; modal with seasons, search progress, parser name
@@ -134,6 +177,7 @@ Open a title card or a torrent and send it to TorrServe. If sign-in or an access
 - **TorrServe**: LAN discovery / custom address; download, share, delete; action chooser on the remote
 - **TorrStream**, **Jellyfin**, and other providers in the dock and hub; return to the hub after Jellyfin
 - “Watch in” list is configurable: on/off and order
+- External IPTV players for Xtream (including Nova Video Player) if you prefer not to use the built-in one
 
 ### TMDB metadata
 
